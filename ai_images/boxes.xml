@@ -29,7 +29,7 @@
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="person" occluded="1" z_order="0" xtl="150" ytl="432" xbr="226" ybr="640">
+    <box label="person" occluded="1" z_order="0" xtl="150" ytl="402" xbr="226" ybr="640">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
     </box>

@@ -17,6 +17,6 @@
 - [x] `report/ai_images.md`: model, prompt, số ảnh sinh và giữ, lỗi thường gặp, so với CARLA
 
 ## Nộp
-- [ ] `git push`, mở repo trên GitHub thấy đủ file
+- [x] `git push`, mở repo trên GitHub thấy đủ file
 - [x] Repo **public**, không có token hay thông tin cá nhân
 - [ ] Dán link repo lên LMS trước hạn
