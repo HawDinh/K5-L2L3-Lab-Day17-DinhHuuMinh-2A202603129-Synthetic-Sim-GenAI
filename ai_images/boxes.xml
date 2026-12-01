@@ -7,15 +7,11 @@
     </task>
   </meta>
   <image id="0" name="g1_01.png" width="1536" height="1024">
-    <box label="bus" occluded="0" z_order="0" xtl="872" ytl="264" xbr="1360" ybr="700">
+    <box label="bus" occluded="0" z_order="0" xtl="42" ytl="134" xbr="480" ybr="488">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="car" occluded="0" z_order="0" xtl="124" ytl="444" xbr="438" ybr="660">
-      <attribute name="source">fixed</attribute>
-      <attribute name="truncated">false</attribute>
-    </box>
-    <box label="person" occluded="1" z_order="0" xtl="1298" ytl="432" xbr="1390" ybr="702">
+    <box label="person" occluded="1" z_order="0" xtl="464" ytl="308" xbr="534" ybr="418">
       <attribute name="source">fixed</attribute>
       <attribute name="truncated">false</attribute>
     </box>

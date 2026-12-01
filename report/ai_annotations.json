@@ -9,24 +9,10 @@
       {
         "label": "bus",
         "bounds": [
-          436,
-          132,
-          680,
-          350
-        ],
-        "occluded": "0",
-        "attributes": {
-          "source": "fixed",
-          "truncated": "false"
-        }
-      },
-      {
-        "label": "car",
-        "bounds": [
-          62,
-          222,
-          219,
-          330
+          21,
+          67,
+          240,
+          244
         ],
         "occluded": "0",
         "attributes": {
@@ -37,10 +23,10 @@
       {
         "label": "person",
         "bounds": [
-          649,
-          216,
-          695,
-          351
+          232,
+          154,
+          267,
+          209
         ],
         "occluded": "1",
         "attributes": {

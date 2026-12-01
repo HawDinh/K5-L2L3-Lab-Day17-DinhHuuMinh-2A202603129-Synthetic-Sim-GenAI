@@ -2,22 +2,22 @@
 
 - Công cụ/model: OpenAI `image_gen` tích hợp trong Codex. Công cụ không trả mã phiên bản model; không tự gán tên GPT Image hay Stable Diffusion. Sinh trực tiếp bằng công cụ, không gọi API bằng key cá nhân.
 - Ngày thực hiện: 01/12/2026. Có sử dụng Codex hỗ trợ xây prompt, review và gán nhãn bằng quan sát ảnh; nhãn không phải ground truth tự sinh từ simulator.
-- 23 yêu cầu tạo ảnh: 20 yêu cầu trả ảnh, 3 yêu cầu không trả ảnh do bộ lọc của công cụ. Có 20 ảnh để QC, giữ 20, loại vì hỏng nặng: 0. Không tính các yêu cầu không trả ảnh vào số ảnh đã sinh.
-- Mỗi ảnh là một lần sinh riêng, 1536×1024, RGB PNG. Không cắt ảnh ghép thành nhiều ảnh, không dùng bản sao hay biến đổi màu để tăng số lượng.
+- Đến bản cập nhật G1 đầu tiên: 37 yêu cầu tạo/chỉnh ảnh, 25 yêu cầu trả ảnh và 12 không trả ảnh. Giữ 20 ảnh trong bộ nộp; 5 kết quả bị thay thế hoặc không được chọn vì bố cục/góc nhìn. Không có ảnh hỏng nặng buộc loại. Các bản nháp không đưa vào thư mục ảnh nộp.
+- 20 ảnh độc lập trong bộ nộp, 1536×1024, RGB PNG; riêng `g1_01` là kết quả chỉnh góc camera từ một ảnh AI nháp đã sinh. Không cắt ảnh ghép thành nhiều ảnh, không dùng bản sao hay biến đổi màu để tăng số lượng.
 - Tệp nộp: [20 ảnh và boxes.xml](../ai_images/), [prompt nguyên văn từng ảnh](ai_prompts.json), [nguồn tọa độ gán nhãn](ai_annotations.json), [kết quả kiểm tra](validation.json).
 
 ## Phân bố và chất lượng
 
 | Nhóm | Số ảnh | person | car | bus |
 |---|---:|---:|---:|---:|
-| G1 | 4 | 4 | 4 | 4 |
+| G1 | 4 | 4 | 3 | 4 |
 | G2 | 4 | 5 | 4 | 4 |
 | G3 | 4 | 10 | 8 | 0 |
 | G4 | 4 | 5 | 4 | 4 |
 | G5 | 4 | 17 | 20 | 6 |
-| Tổng | 20 | 41 | 40 | 18 |
+| Tổng | 20 | 41 | 39 | 18 |
 
-Tổng 99 box. Mỗi nhóm có ít nhất 4 ảnh; không ép mỗi ảnh phải có đủ 3 lớp. G3 chủ yếu là người và xe đỗ theo kịch bản. G1 gồm các pha vừa ló ra và đã lộ; `g1_01` và `g1_04` còn trên vỉa hè, nên mức độ băng qua đường chưa mạnh bằng `g1_03`. Đây là giới hạn còn lại của bộ ảnh, không coi prompt là bằng chứng ảnh đã đạt hoàn toàn.
+Tổng 98 box. Mỗi nhóm có ít nhất 4 ảnh; không ép mỗi ảnh phải có đủ 3 lớp. `g1_01` đã được người học duyệt: camera ở làn phải, bus ở lề trái chiều đối diện, học sinh từ sau đuôi bước sang phải trên lòng đường. Ảnh này có bus/person, không có ô tô độc lập để gán car; phần nắp xe camera không phải một car riêng. `g1_02`–`g1_04` vẫn là ảnh cũ; `g1_02` và `g1_04` còn trên vỉa hè, đang chờ các ảnh thay thế được duyệt. Không coi prompt là bằng chứng ảnh đã đạt hoàn toàn.
 
 ## Quy tắc gán nhãn
 
@@ -30,7 +30,7 @@ Tổng 99 box. Mỗi nhóm có ít nhất 4 ảnh; không ép mỗi ảnh phải
 
 ## Lỗi thường gặp và quyết định giữ ảnh
 
-Không thấy ảnh ghép sai cảnh hay người/xe biến dạng nghiêm trọng buộc loại. Tuy vậy bàn tay, khuôn mặt xa, gương, biển số và chi tiết đèn chưa bảo đảm đúng vật lý. Công cụ vẫn tạo chữ/logo dù prompt hạn chế chữ, ví dụ chữ trên xe trường học; không dùng chúng làm nhãn OCR. Số người/xe đôi lúc lệch prompt (đặc biệt G5), do đó nhãn dựa trên ảnh, không dựa trên yêu cầu số lượng. Một số cảnh sạch và điện ảnh; prompt loại xe máy giúp dễ gán nhãn nhưng làm giao thông Việt Nam kém đại diện. G1 thiếu đủ các pha băng qua làn và G2 có một ảnh chập tối. Giữ ảnh như các biến thể có nêu giới hạn, không báo cáo chúng là dữ liệu thực.
+Không thấy ảnh ghép sai cảnh hay người/xe biến dạng nghiêm trọng buộc loại. Tuy vậy bàn tay, khuôn mặt xa, gương, biển số và chi tiết đèn chưa bảo đảm đúng vật lý. Công cụ vẫn tạo chữ/logo dù prompt hạn chế chữ, ví dụ chữ trên xe trường học; không dùng chúng làm nhãn OCR. Số người/xe đôi lúc lệch prompt (đặc biệt G5), do đó nhãn dựa trên ảnh, không dựa trên yêu cầu số lượng. Một số cảnh sạch và điện ảnh; prompt loại xe máy giúp dễ gán nhãn nhưng làm giao thông Việt Nam kém đại diện. G1 đã sửa `g1_01` theo bố cục làn phải nhưng ba ảnh còn lại chưa được thay; G2 có một ảnh chập tối. Giữ ảnh như các biến thể có nêu giới hạn, không báo cáo chúng là dữ liệu thực.
 
 ## So với CARLA
 
@@ -44,12 +44,34 @@ Không thấy ảnh ghép sai cảnh hay người/xe biến dạng nghiêm trọ
 
 [Ảnh gốc](../ai_images/g1_01.png)
 
-Trẻ đã lộ gần toàn thân ở góc đầu bus vàng, đứng cạnh vỉa hè; bối cảnh nhà dân Việt Nam và xe con trái. Đây là pha sau khi xuất hiện, chưa thể hiện bước băng xuống đường; giữ như mẫu đối chứng ít che khuất.
+Camera nằm giữa làn phải rõ hơn, vạch vàng ở bên trái camera; bus vàng đỗ sát lề trái thuộc chiều đối diện và đầu xe hướng về camera. Học sinh ở phía xa sau đuôi bus, sải bước từ trái ảnh sang phải trên lòng đường; phần tay/thân phía sau còn bị bus che nên person có occluded=1. Bus không bị cắt biên. Không có sedan trong ảnh mới; xóa box car của ảnh cũ. Bố cục được người học duyệt trước khi cập nhật repo. Từ một ảnh chỉ xác nhận tư thế bước và quan hệ che khuất quan sát được, không suy ra vận tốc hay chuỗi chuyển động.
 
-Prompt nguyên văn:
+Prompt sinh ảnh nền trước khi chỉnh camera:
 
 ```text
-A realistic landscape dashcam photo of a quiet Vietnamese residential street in overcast daylight. A yellow school minibus is parked on the right beside the sidewalk, a silver sedan is parked on the left. A school-age child wearing a backpack is visible beside the front end of the parked bus, standing on the sidewalk. The bus partially hides one leg. All vehicles are stationary. Ordinary calm everyday scene. Camera height 1.6 meters, straight horizontal road perspective, realistic anatomy and architecture. Exactly one person, one bus and one car. Single photograph, no collage, no labels, no watermark. 1536x1024.
+Create one photorealistic landscape dashcam photograph for a Vietnamese road-safety education dataset.
+
+The scene is a quiet two-way Vietnamese residential street with right-hand traffic. A clearly visible dashed yellow centerline divides the two directions. The camera is inside a stationary car positioned in its OWN RIGHT-HAND LANE, on the RIGHT side of the centerline. The dashcam looks forward along this right-hand lane; the camera car's hood is visible at the bottom.
+
+On the LEFT side of the image, a school bus is parked close to the LEFT curb, entirely within the opposite-direction lane, facing the camera. Its front windshield, headlights and front bumper face us. Its long side recedes away from the camera toward its far rear. The bus's front is closest to the camera; its rear is farther away.
+
+A schoolchild carrying a backpack is at that FAR REAR corner of the bus, farther from the camera than the bus. The child is taking a walking step from LEFT TO RIGHT in the image, emerging from behind the bus into the roadway toward the centerline. Show the child appearing just to the RIGHT of the distant rear corner of the bus, with part of the trailing body still concealed by the bus. The leading foot is visibly on asphalt. Keep the child near the bus's far rear, on the opposite-direction side of the centerline, at this early stage of crossing.
+
+This is a calm staged pedestrian-safety demonstration on a closed street; all vehicles are stationary. Include Vietnamese low-rise houses, sidewalks and clearly delineated curbs. Natural anatomy, realistic depth and proportions, ordinary daylight, bus wheels in contact with the road. The right-hand lane ahead of the camera remains clear.
+
+Single photograph, 1536x1024, without annotations, arrows, bounding boxes or collage.
+```
+
+Prompt chỉnh ảnh nguyên văn:
+
+```text
+Edit the attached dashcam photograph. Change the camera's lateral position so that it is unmistakably centered WITHIN THE RIGHT-HAND LANE of this two-way road, rather than near the road centerline. Re-render the perspective from this new viewpoint, not merely crop or pan the original image.
+
+The dashcam is centered over the hood of a stationary car in the middle of the RIGHT lane, pointing straight along that lane. At the bottom visible road area just beyond the hood, the dashed yellow ROAD CENTERLINE must be far to the LEFT of the image center, approximately one quarter of the image width. The right curb is to the right. The midpoint of the right lane between that yellow line and the right curb aligns with the center of the image and the center of the car hood. Perspective lines converge naturally in the distance. Show ample right-lane asphalt directly ahead of the camera, clearly separated from the opposite lane by the yellow line.
+
+Preserve the yellow school bus parked close to the LEFT curb in the opposite-direction lane, with its FRONT facing the camera and its long side receding toward the distant rear. Preserve a schoolchild emerging from behind the FAR REAR corner of this bus, farther from the camera than the bus, taking a step LEFT TO RIGHT into the asphalt roadway. The bus still hides part of the child's trailing body. Keep the child near the far rear, in the opposite-direction half of the road at this early crossing stage.
+
+Preserve the Vietnamese residential street, natural daylight, realistic walking anatomy, realistic proportions and physically plausible road geometry. All vehicles stationary. Produce one photorealistic landscape image, 1536x1024, with no arrows, annotations, boxes or collage.
 ```
 
 ### g1_02.png

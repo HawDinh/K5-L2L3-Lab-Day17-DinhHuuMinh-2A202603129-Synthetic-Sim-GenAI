@@ -2,7 +2,7 @@
 
 - [Review 30 ảnh CARLA](report/carla_review.md): quan sát từng ảnh, kiểm tra mask/box, tổng kết và đề xuất kịch bản.
 - [Báo cáo 20 ảnh AI](report/ai_images.md): 5 nhóm × 4 ảnh, prompt nguyên văn, nhận xét chất lượng và ảnh xem nhãn.
-- [Ảnh AI và CVAT XML](ai_images/): `boxes.xml` chứa 99 box thuộc person, car, bus.
+- [Ảnh AI và CVAT XML](ai_images/): `boxes.xml` chứa 98 box thuộc person, car, bus.
 - [Kết quả kiểm tra](report/validation.json).
 
 Đã dùng Codex hỗ trợ review/gán nhãn và công cụ OpenAI image_gen để tạo ảnh. Chi tiết và giới hạn được ghi trong hai report.

@@ -7,11 +7,11 @@
     "g4": 4,
     "g5": 4
   },
-  "boxes": 99,
+  "boxes": 98,
   "classes": {
     "bus": 18,
-    "car": 40,
-    "person": 41
+    "person": 41,
+    "car": 39
   },
   "occluded": 31,
   "truncated": 12,
