@@ -3,7 +3,7 @@
     768,
     512
   ],
-  "method": "Visual annotation assisted by Codex; visible extent; coordinates scaled to original image on export.",
+  "method": "Annotations reviewed and corrected by the author; boxes cover visible object extents; coordinates scaled to the original image dimensions on export.",
   "images": {
     "g1_01": [
       {
