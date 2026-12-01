@@ -1,0 +1,152 @@
+[
+  [
+    "Xe buýt chắn ngang gần hết đường trước tòa nhà đỏ; người đi bộ ở giữa, nhìn đủ cơ thể. Mặt đường và thân xe khá sáng, không thấy mưa rõ; bánh xe có cảm giác thiếu tiếp xúc mặt đường.",
+    "Mask người sát dáng, box bus chứa cả vùng nền ở các góc do hình chữ nhật; không thấy xe con rõ để đòi thêm nhãn.",
+    "Đặt xe buýt bằng raycast xuống mặt đường, bật vật lý và chờ ổn định; tăng precipitation từ 42 lên 70, kiểm tra ảnh trước khi xuất."
+  ],
+  [
+    "Xe buýt ở sát tường đá bên phải; cây bên trái che một phần đuôi/mái xe. Người đi ở sát đầu xe, nền đường có phản quang nhưng chưa thấy hạt mưa.",
+    "Mask bus loại phần cây che; visibility 0,938 phù hợp mức che nhẹ. Box người đủ đầu và bàn chân, nên giữ.",
+    "Dịch bus khỏi mép vỉa hè 0,5–1 m và lấy thêm frame người vừa ló ra ở góc đầu xe; kiểm tra bóng tiếp xúc bánh xe."
+  ],
+  [
+    "Đường rộng có cột đèn và nhà trắng; người trước thân bus hơi nhòe ở chân. Cảnh giống chập tối, xe và người vẫn sáng, lưu lượng quan sát rất thấp.",
+    "Mask/box người bám phần cơ thể nhìn thấy; visibility gần 1 nên đây là người lộ rõ, không phải ca khuất mạnh.",
+    "Thay đổi vận tốc người 0,8–1,5 m/s, lấy các pha trước/khi/sau bus, thêm xe nền có thể nhìn thấy và tăng biểu hiện mưa."
+  ],
+  [
+    "Cây sát trái che một phần bus; người gần bánh sau, xe đỏ nhìn thấy bên phải. Xe buýt chắn ngang đường khá gượng, ánh sáng đèn làm nền sáng.",
+    "Mask bus tránh cây; car#16 có box 129×39 và visibility 1, nên giữ. Người rõ, chưa thấy đối tượng lớn bỏ sót.",
+    "Giảm góc yaw bus thành các mức 30/60/90 độ, tránh thân cây, thêm pha người đi từ phía bị bus che ra."
+  ],
+  [
+    "Bus rất lớn, gần chạm mép trái; người ở giữa và chậu cây trên vỉa hè phải. Bánh xe dường như nhấc khỏi mặt đường, mưa không rõ.",
+    "car#4 chỉ còn dải 77×5 px, visibility 0,012; nên lọc khỏi bộ phát hiện thông thường hoặc đánh dấu ignore. Box người và mask bus hữu ích.",
+    "Tăng khoảng cách bus đến 12–16 m, ổn định vật lý, chỉ nhận xe nền khi có phần nhìn thấy đủ lớn; tăng mưa và độ ướt."
+  ],
+  [
+    "Bus ngang đoạn đường cong cạnh lan can; người trước nửa phải bus, đủ chân tay. Đường trông khá khô, không thể xác nhận mưa 42 chỉ từ ảnh.",
+    "Hai đối tượng bus/person được tô đúng phần thấy; người visibility 1, chưa thể hiện nguy cơ xuất hiện đột ngột từ sau bus.",
+    "Đổi thời điểm người xuất hiện để bus che 30–70% cơ thể ở một số frame; tăng wetness lên 80 và thêm vũng nước."
+  ],
+  [
+    "Xe con tối bị cắt ở mép trái, bus nằm trước nhà đỏ, người ở giữa. Có phản quang đỏ dưới gầm nhưng mưa yếu.",
+    "car#12 chạm biên trái cần giữ và ghi truncated nếu đưa sang nhãn huấn luyện; car#7 chỉ 82×18 px, visibility 0,183 nên lọc/ignore.",
+    "Cho xe nền vào trọn khung hơn, tạo các ca che khuất có chủ ý thay vì dải dưới gầm, thêm mưa nhìn thấy được."
+  ],
+  [
+    "Ở hầm/cầu chui, cột lớn trái và đèn trần làm bus sáng mạnh; người trước bánh sau. Mặt đường bóng nhưng cảnh có mái che nên không kiểm chứng được mưa ngoài trời.",
+    "car#2 chỉ 38×9 px, visibility 0,031, không đủ hình dạng ô tô. Mask người rõ; bus không tô cột che.",
+    "Giữ ca trong hầm làm biến thể ánh sáng, đồng thời lấy frame ra cửa hầm nơi thấy mưa; lọc nhãn xe con quá mỏng."
+  ],
+  [
+    "Bus trước cụm nhà trắng, người ở phía phải trung tâm. Bánh xe và bóng tiếp xúc không thuyết phục, đường thưa và ít dấu hiệu mưa.",
+    "Box bus theo được gương; người 43×133 px rõ và visibility 1. Không kết luận thiếu xe chỉ vì không có box car: xe có thể khuất hoàn toàn.",
+    "Sửa cao độ bus bằng mô phỏng vật lý; đặt một xe con lệch làn để nhìn thấy thân, chia mưa 42/70/90."
+  ],
+  [
+    "Bus ngang khúc cua khu nhà thấp và thảm cỏ phải; người đi bên trái tâm ảnh. Đèn sáng dịu, nhiều mảng đường trông khô.",
+    "Mask người đầy đủ, bus visibility 0,98; hai nhãn dễ, thiếu ví dụ người bị bus che.",
+    "Cho bus dừng sát lề và người xuất hiện từ đầu/đuôi xe; lấy nhiều pha visibility thay vì luôn để người ở trước thân bus."
+  ],
+  [
+    "Bus có kích thước nhỏ hơn các ảnh gần, nền cây và tường gạch; người trước nửa phải bus. Có vệt sáng trên đường nhưng chưa đủ bằng chứng mưa.",
+    "Người 38×115 px vẫn đủ giữ; mask hai lớp phù hợp, bus gần như lộ toàn bộ (0,989).",
+    "Thêm mức khoảng cách 8/12/18 m và thay đổi vóc dáng người; xác minh mưa bằng frame RGB thay vì chỉ tin thông số."
+  ],
+  [
+    "Bus rất gần, nghiêng nhẹ trong phối cảnh, người ở trước bánh sau bên trái; nền nhà cao tầng. Bánh xe có vẻ lơ lửng.",
+    "Box người 52×146 px đủ đầu chân; bus visibility 0,978, mask không phải độ tin cậy dự đoán. Không thấy xe con rõ.",
+    "Đưa bus về mặt đường và tăng thời gian chờ vật lý; cân bằng ảnh gần với ảnh xa, giảm phơi sáng khi muốn mô tả đêm."
+  ],
+  [
+    "Bus xa hơn cạnh tường đá sáng; người ở phía trước và xe con chỉ ló trái/dưới bus. Đèn rọi tường tạo tương phản mạnh.",
+    "car#2 80×6 px, visibility 0,028 nên ignore; car#17 23×29 px, visibility 0,265 còn rất nhỏ, giữ như ca khó nếu kiểm tra RGB gốc, không suy diễn phần khuất.",
+    "Dịch xe nền sang trái để có ít nhất nửa thân nhìn thấy; tạo chuỗi người che 25/50/75%, tăng đa dạng khoảng cách."
+  ],
+  [
+    "Bus ngang đường, người ở trái tâm và xe đỏ tại mép phải sát tường. Ánh đèn rõ, bánh bus chưa tạo cảm giác đặt vững.",
+    "car#14 181×59 px chạm biên phải (x+w=960), nên giữ nhưng đánh dấu bị cắt; person rõ, mask bus khá sát.",
+    "Cho xe đỏ vào khung thêm 1–2 m, thay đổi đèn và vị trí bus; kiểm tra va chạm với vỉa hè và mặt đường."
+  ],
+  [
+    "Người đi sát góc đầu bus bên phải, nền tường đá và cây; phần đường giữa vẫn trống. Đây là vị trí phù hợp để dựng pha người vừa ló ra, nhưng hiện người gần như thấy hết.",
+    "Person visibility 0,999, không nên mô tả là bị che nặng; mask/box bám cơ thể và bus.",
+    "Lùi thời điểm chụp 0,3–0,6 giây để bus che thân người; bổ sung ảnh ngay sau đó và tăng rain/wetness để đạt đêm mưa."
+  ],
+  [
+    "Có hai người: người chính trước bánh trước bus và một người áo xanh trên vỉa hè phải cạnh ghế/thùng rác. Cảnh sáng, bus và người dễ tách.",
+    "Cả person#3 và person#7 có box riêng; người thứ hai 53×187 px nên giữ. Không gộp hai người vào một box.",
+    "Mở rộng biến thể nhiều người với quỹ đạo khác nhau; thêm một người bị bus che thật sự, tránh chỉ thay người nền."
+  ],
+  [
+    "Người trước phần đuôi bus bên trái; tường gạch và cây lặp với vài frame khác. Bus gần, bánh xe trông thiếu trọng lượng.",
+    "Người 53×148 px, visibility 1; mask rõ. Chưa có nhãn person khuất để bổ sung ca hiếm.",
+    "Cho người bắt đầu sau đuôi bus, thay blueprint/quần áo và seed; giữ đủ các giai đoạn bị che, ló ra và lộ rõ."
+  ],
+  [
+    "Bus rất lớn, người ở giữa và mũi tên rẽ phải trên đường; vỉa hè/rào trắng bên phải. Có phản chiếu nhưng mưa khó thấy.",
+    "Box bus rộng 726 px, person 52×163 px; cả hai gần như lộ toàn bộ. Nhãn đúng phần thấy, độ đa dạng kích thước còn thấp.",
+    "Tăng khoảng cách camera–bus, thay vị trí ngang và hướng băng qua; sửa tiếp xúc bánh xe, bật mưa mạnh hơn."
+  ],
+  [
+    "Ở giao lộ có đèn đỏ, nhà gạch hai bên; người nhìn gần như nghiêng cạnh nên thân hẹp. Bus vẫn chắn ngang nhiều làn.",
+    "Box person chỉ rộng 27 px nhưng cao 126 px, không phải nhãn lỗi vì dáng nghiêng; visibility 1, nên giữ.",
+    "Thêm các góc quay người 0/45/90 độ, điều khiển bus dừng phù hợp đèn giao thông và cho xe nền xuất hiện ở làn bên."
+  ],
+  [
+    "Dưới cầu cạn với cột bê tông bên phải; người trước phần đầu bus. Kết cấu phía trên khá sáng, bus có cảm giác lơ lửng.",
+    "Mask bus loại nền cầu/cột, người 41×128 px còn rõ. Không thấy mask cho kết cấu là đúng vì bộ này chỉ có ba lớp.",
+    "Giữ biến thể dưới cầu, bổ sung đầu ra cầu với mưa và chói đèn; raycast mặt đường tại vị trí spawn bus."
+  ],
+  [
+    "Bus trước giao lộ, một ô tô tối ló bên trái cùng đèn pha; người ở trước đuôi bus. Mặt đường có vùng sáng do đèn.",
+    "car#4 129×77 px, visibility 0,58 là ca che khuất hữu ích; car#2 chỉ 6×2 px, visibility 0,001 nên ignore. Box người rõ.",
+    "Đặt xe con lệch bus thêm để có nhiều mức che 0,25/0,5/0,75; loại dải vài pixel khỏi đánh giá phát hiện."
+  ],
+  [
+    "Trong hầm, cột trái che đuôi bus; người ở trước đầu xe. Phản xạ đèn trần nổi bật, mưa không thể nhìn trong vùng có mái.",
+    "Bus visibility 0,862 đúng với bị cột che; mask không tô cột, người lộ đủ nên giữ cả hai.",
+    "Quét vị trí camera ngang ±0,5 m để thay che khuất bus, đồng thời cho người bước ra từ vùng cột/bus che; thêm ảnh ngoài hầm."
+  ],
+  [
+    "Dưới kết cấu cầu, nhà gạch đỏ bên phải; người ở giữa trước thân bus, ánh sáng vàng làm cảnh sáng hơn đêm mưa.",
+    "Người 49×153 px đủ lớn; bus visibility 0,984, mask bám thân/gương. Không có che khuất người đáng kể.",
+    "Giảm phơi sáng trong dải kiểm soát, thêm vùng trời/mưa ngoài cầu; đa dạng blueprint bus và vị trí người thay vì lặp bố cục."
+  ],
+  [
+    "Cột cầu lớn ở giữa che bus khá mạnh; người đứng trước cột trong vùng rất tối, gần hòa vào nền. Không nên nhầm tương phản thấp với bị che hình học.",
+    "Bus visibility 0,66 phù hợp cột che; người visibility 1 dù RGB tối. Mask người cần đối chiếu ảnh sáng hơn để kiểm tra rìa, giữ như ca thiếu sáng.",
+    "Giữ ca khó này, thêm phơi sáng sáng hơn 1–2 EV làm đối chứng và frame người rời bóng cột; kiểm tra bus không xuyên công trình."
+  ],
+  [
+    "Giao lộ tối có vạch qua đường, người ở bên phải tâm; xe đỏ ló sau đầu bus. Đây là ảnh gần ý đêm hơn nhiều frame sáng.",
+    "car#6 57×36 px, visibility 0,457 nên giữ như ca khuất; car#2 3×3 px, visibility 0,002 nên ignore. Person không bị che mạnh.",
+    "Tăng mưa nhìn thấy được và vũng nước, lấy thêm pha xe đỏ ló nhiều hơn; giữ ánh sáng tối nhưng tránh mất toàn bộ chi tiết người."
+  ],
+  [
+    "Dưới cầu cạn kéo dài, bus và người ở giữa khung; xe con ở rất xa trái chỉ là vệt nhỏ. Bánh xe vẫn có dấu hiệu nhấc khỏi đường.",
+    "car#4 chỉ 9×4 px dù visibility 1: hoàn toàn lộ nhưng quá nhỏ, nên lọc. Người 48×146 px và bus đủ giữ.",
+    "Áp dụng cả ngưỡng kích thước và visibility, đặt xe nền gần hơn; sửa cao độ bus và thêm đoạn mưa ngoài cầu."
+  ],
+  [
+    "Đường hẹp sát tường/cột lớn trái, bus che ngang và người ở rìa bóng tối bên trái. RGB rất tối, bus bị công trình che.",
+    "Bus visibility 0,797; người 29×131 px và visibility 1 nhưng tương phản thấp. Giữ ca tối, không vẽ box nới sang phần không nhìn được.",
+    "Tăng ánh đèn xe hoặc phơi sáng có kiểm soát, tạo cặp cùng cảnh sáng/tối; dịch bus tránh sát tường rồi kiểm tra va chạm."
+  ],
+  [
+    "Bus trước tòa nhà cao, người chính sát đầu xe và người thứ hai trên vỉa hè phải; hai người tách biệt rõ, cảnh khá sáng.",
+    "Có person#3 và person#29 (40×92 px, visibility 0,999); giữ cả hai. Người xa không phải xe hay bóng, box riêng phù hợp.",
+    "Thêm pha người thứ hai xuất hiện sau bus, biến đổi khoảng cách và quần áo; tăng mưa thay vì chỉ tăng phản quang mặt đường."
+  ],
+  [
+    "Bus ngang trước cột đèn trắng và tín hiệu giao thông; người ở trái tâm hơi nhòe chân. Đường trống, mưa không rõ.",
+    "Person 40×131 px, visibility 1, box bao đủ dáng; bus mask rõ. Chưa thấy lý do thêm nhãn car khi không có xe rõ trong RGB.",
+    "Quét motion blur theo vận tốc và thêm xe nền trong trường nhìn; dùng nhiều seed, kiểm soát bus để không lơ lửng."
+  ],
+  [
+    "Bus xa hơn cạnh tường đá phải, người trước đầu xe và dải ô tô nhỏ dưới nửa trái bus. Đèn rọi tường mạnh, cảnh vẫn ít mưa nhìn thấy.",
+    "car#2 81×11 px, visibility 0,094 nên ignore/lọc; person 38×117 px đủ giữ, mask bus gần trọn.",
+    "Dịch ô tô ra khỏi gầm bus để nhìn đủ hình dạng; lấy chuỗi người vừa ló ra, tăng precipitation 70–90 và xác nhận bằng RGB."
+  ]
+]

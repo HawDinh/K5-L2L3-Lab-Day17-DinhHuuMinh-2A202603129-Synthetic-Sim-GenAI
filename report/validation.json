@@ -1,0 +1,21 @@
+{
+  "images": 20,
+  "groups": {
+    "g1": 4,
+    "g2": 4,
+    "g3": 4,
+    "g4": 4,
+    "g5": 4
+  },
+  "boxes": 99,
+  "classes": {
+    "bus": 18,
+    "car": 40,
+    "person": 41
+  },
+  "occluded": 31,
+  "truncated": 12,
+  "reviewed_carla_frames": 30,
+  "unique_image_hashes": 20,
+  "xml_roundtrip": "passed"
+}

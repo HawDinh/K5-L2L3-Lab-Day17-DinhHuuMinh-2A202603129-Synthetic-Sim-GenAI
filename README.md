@@ -1,5 +1,7 @@
 # Day 17 · Dữ liệu mô phỏng và ảnh AI
 
+Bản thực hiện: [RUN_LAB17.md](RUN_LAB17.md) · [Review CARLA](report/carla_review.md) · [Báo cáo ảnh AI](report/ai_images.md) · [Nhãn XML](ai_images/boxes.xml).
+
 Bài cá nhân. **Mở 08:00 ngày 01/12/2026, đóng 12:00 ngày 02/12/2026.**
 
 Bạn nhận một lô ảnh sinh bằng CARLA theo kịch bản "người băng qua đường trước xe buýt, đêm mưa". Đánh giá lô đó, rồi tự sinh thêm ảnh bằng AI cho những tình huống còn thiếu và gán nhãn.

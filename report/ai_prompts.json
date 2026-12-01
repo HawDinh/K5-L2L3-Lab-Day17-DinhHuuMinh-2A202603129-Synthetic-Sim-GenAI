@@ -1,0 +1,122 @@
+[
+  {
+    "image": "g1_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "A realistic landscape dashcam photo of a quiet Vietnamese residential street in overcast daylight. A yellow school minibus is parked on the right beside the sidewalk, a silver sedan is parked on the left. A school-age child wearing a backpack is visible beside the front end of the parked bus, standing on the sidewalk. The bus partially hides one leg. All vehicles are stationary. Ordinary calm everyday scene. Camera height 1.6 meters, straight horizontal road perspective, realistic anatomy and architecture. Exactly one person, one bus and one car. Single photograph, no collage, no labels, no watermark. 1536x1024."
+  },
+  {
+    "image": "g1_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Single realistic landscape dashcam photograph of a Vietnamese school pickup area. A stationary green school bus parked at the left curb of a quiet Vietnamese residential street. On the sidewalk just behind the rear corner of the bus, a schoolchild with a blue backpack is coming into view, partly hidden by the bus body. One white sedan parked at the right curb. A calm everyday school pickup scene in daylight. Camera mounted inside a stationary car at driver eye level, view along street. Realistic anatomy, vehicles and houses. Exactly one child, one bus, one parked car. No labels or bounding boxes, no collage, no watermark. 1536x1024."
+  },
+  {
+    "image": "g1_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. Single landscape dashcam photograph, road camera height 1.6 meters, Vietnamese low-rise neighborhood houses. A white school minibus parked on the right side of a Vietnamese neighborhood street. A child wearing a red backpack steps from behind its rear corner into view beside a marked pedestrian crossing, legs visible, one shoulder hidden by the bus. A blue sedan parked on the left. Calm bright morning, all cars stationary. Exactly one child, one bus and one car, no additional people or traffic. Realistic anatomy and physically plausible road geometry. No labels, boxes, collage or watermark. 1536x1024."
+  },
+  {
+    "image": "g1_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Single realistic landscape dashcam photograph of a Vietnamese school pickup area. A stationary blue school bus parked at the right curb of a quiet Vietnamese neighborhood street. A schoolchild with a yellow backpack is walking along the sidewalk and coming into view from behind the bus, partly hidden by its rear corner. One silver sedan is parked on the left. Calm everyday school commute in overcast daylight. Camera mounted inside a stationary car at driver eye level, view along street. Realistic anatomy, vehicles and houses. Exactly one child, one bus, one parked car. No labels or bounding boxes, no collage, no watermark. 1536x1024."
+  },
+  {
+    "image": "g2_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. Single realistic landscape dashcam photograph, driver eye height 1.6 meters. Hanoi old residential street at night in heavy rain. One adult with a red umbrella crossing from left to right, a stationary white sedan on the right and a blue city bus stopped farther ahead. Wet asphalt, streetlights and rain streaks. Realistic Vietnamese architecture, physically plausible vehicles, natural human anatomy. Calm stationary traffic yielding to pedestrians. Keep all specified objects distinct and clearly visible, no additional traffic or people in distant background. No text, labels, boxes, collage or watermark. Landscape 1536x1024."
+  },
+  {
+    "image": "g2_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. Single realistic landscape dashcam photograph, driver eye height 1.6 meters. Da Nang urban road at night in heavy monsoon rain. One adult in a yellow raincoat at a marked pedestrian crossing, a black car stopped on the left and a white bus stopped on the right. Wet road reflections and windshield droplets. Realistic Vietnamese architecture, physically plausible vehicles, natural human anatomy. Calm stationary traffic yielding to pedestrians. Keep all specified objects distinct and clearly visible, no additional traffic or people in distant background. No text, labels, boxes, collage or watermark. Landscape 1536x1024."
+  },
+  {
+    "image": "g2_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. Single realistic landscape dashcam photograph, driver eye height 1.6 meters. Vietnamese suburban avenue at blue hour with heavy rain. An adult with a transparent umbrella crossing ahead, one red compact car stopped on the right and one green public bus stopped on the left. Clearly visible rain and wet asphalt. Realistic Vietnamese architecture, physically plausible vehicles, natural human anatomy. Calm stationary traffic yielding to pedestrians. Keep all specified objects distinct and clearly visible, no additional traffic or people in distant background. No text, labels, boxes, collage or watermark. Landscape 1536x1024."
+  },
+  {
+    "image": "g2_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. Single realistic landscape dashcam photograph, driver eye height 1.6 meters. Hue street at night in pouring rain. Two adults crossing together at a zebra crossing, a silver sedan stopped on the left, a cream city bus stopped on the right. Streetlights, puddles, rain streaks, realistic reflections. Realistic Vietnamese architecture, physically plausible vehicles, natural human anatomy. Calm stationary traffic yielding to pedestrians. Keep all specified objects distinct and clearly visible, no additional traffic or people in distant background. No text, labels, boxes, collage or watermark. Landscape 1536x1024."
+  },
+  {
+    "image": "g3_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE landscape dashcam photograph, eye height 1.6 meters, realistic road camera perspective. Narrow Hanoi residential alley in daylight, a white van parked along the left wall, a blue compact sedan parked along the right wall, two adults walking in the open center. Old plaster buildings, potted plants. Make people and cars distinct, realistic anatomy and vehicle structure. No motorcycles, no extra people or traffic in distance. All vehicles parked. No collage, labels, boxes, watermark or legible signage. 1536x1024."
+  },
+  {
+    "image": "g3_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE landscape dashcam photograph, eye height 1.6 meters, realistic road camera perspective. Narrow Ho Chi Minh City alley at midday, a red compact car parked on the left, a silver van parked on the right, three adults walking separately along the alley. Low-rise Vietnamese homes and balconies. Make people and cars distinct, realistic anatomy and vehicle structure. No motorcycles, no extra people or traffic in distance. All vehicles parked. No collage, labels, boxes, watermark or legible signage. 1536x1024."
+  },
+  {
+    "image": "g3_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE landscape dashcam photograph, eye height 1.6 meters, realistic road camera perspective. Tight Vietnamese residential lane in morning sunlight, two parked compact cars facing the camera along the right wall, three adults walking at different distances on the left. Concrete houses and overhead wires. Make people and cars distinct, realistic anatomy and vehicle structure. No motorcycles, no extra people or traffic in distance. All vehicles parked. No collage, labels, boxes, watermark or legible signage. 1536x1024."
+  },
+  {
+    "image": "g3_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE landscape dashcam photograph, eye height 1.6 meters, realistic road camera perspective. Narrow Hue neighborhood alley in overcast daylight, a parked white delivery van on the right and a parked green sedan on the left, two adults walking between the vehicles. Weathered Vietnamese houses, realistic cramped street. Make people and cars distinct, realistic anatomy and vehicle structure. No motorcycles, no extra people or traffic in distance. All vehicles parked. No collage, labels, boxes, watermark or legible signage. 1536x1024."
+  },
+  {
+    "image": "g4_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. One realistic landscape dashcam photograph, driver eye height 1.6 meters, straight road perspective. Vietnamese rural road in dense morning fog, one green city bus ahead on the left, one white sedan ahead on the right, one adult walking along the right roadside. Mist reduces background contrast but foreground outlines are clear. Physically plausible vehicle geometry and human anatomy. All specified objects separate, no other people or vehicles in background. No labels, boxes, collage, watermark or readable signage. 1536x1024."
+  },
+  {
+    "image": "g4_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. One realistic landscape dashcam photograph, driver eye height 1.6 meters, straight road perspective. Vietnamese suburban street in golden sunrise backlight, a blue bus stopped on the right, a black sedan stopped on the left and one adult crossing the road. Bright low sun and realistic glare, readable foreground silhouettes. Physically plausible vehicle geometry and human anatomy. All specified objects separate, no other people or vehicles in background. No labels, boxes, collage, watermark or readable signage. 1536x1024."
+  },
+  {
+    "image": "g4_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. One realistic landscape dashcam photograph, driver eye height 1.6 meters, straight road perspective. Da Lat hillside road in thick morning fog, one cream minibus traveling ahead in the center, one silver car parked on the right, two adults standing on the left roadside. Diffuse cool light and pine trees. Physically plausible vehicle geometry and human anatomy. All specified objects separate, no other people or vehicles in background. No labels, boxes, collage, watermark or readable signage. 1536x1024."
+  },
+  {
+    "image": "g4_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. One realistic landscape dashcam photograph, driver eye height 1.6 meters, straight road perspective. Vietnamese urban street with strong sunset backlighting, one yellow public bus stopped on the left, one red sedan stopped on the right, one adult pedestrian at a crossing in front. Warm light, natural lens flare, visible foreground details. Physically plausible vehicle geometry and human anatomy. All specified objects separate, no other people or vehicles in background. No labels, boxes, collage, watermark or readable signage. 1536x1024."
+  },
+  {
+    "image": "g5_01.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE realistic landscape dashcam photograph, fixed driver eye level 1.6 meters and road perspective. Hanoi city street at evening rush hour, two public buses and four cars queued ahead, four adults on the sidewalks. Realistic dense stationary urban traffic, Vietnamese shops, overhead wires, warm dusk light. Realistic vehicle shapes, natural human anatomy, distinct foreground objects. No motorcycles or bicycles, no people inside vehicles recognizable through glass. No labels, boxes, collage, watermark or readable text. 1536x1024."
+  },
+  {
+    "image": "g5_02.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE realistic landscape dashcam photograph, fixed driver eye level 1.6 meters and road perspective. Ho Chi Minh City boulevard at afternoon rush hour, one green city bus on the right and five compact cars in a close queue, three adults waiting at a pedestrian crossing on the left. Dense traffic, tropical trees and Vietnamese shophouses. Realistic vehicle shapes, natural human anatomy, distinct foreground objects. No motorcycles or bicycles, no people inside vehicles recognizable through glass. No labels, boxes, collage, watermark or readable text. 1536x1024."
+  },
+  {
+    "image": "g5_03.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE realistic landscape dashcam photograph, fixed driver eye level 1.6 meters and road perspective. Da Nang avenue during morning rush hour, two city buses among four queued cars, three adults walking along the sidewalk. Cars partially occlude each other naturally, realistic Vietnamese buildings and diffuse morning light. Realistic vehicle shapes, natural human anatomy, distinct foreground objects. No motorcycles or bicycles, no people inside vehicles recognizable through glass. No labels, boxes, collage, watermark or readable text. 1536x1024."
+  },
+  {
+    "image": "g5_04.png",
+    "tool": "OpenAI built-in image_gen",
+    "model": "Model version not exposed by tool",
+    "prompt": "Use case: photorealistic-natural. ONE realistic landscape dashcam photograph, fixed driver eye level 1.6 meters and road perspective. Vietnamese city intersection during evening rush hour, one blue bus and five cars waiting at a red traffic signal, four adult pedestrians crossing in front at a zebra crossing. Dusk street lighting and urban Vietnamese architecture. Realistic vehicle shapes, natural human anatomy, distinct foreground objects. No motorcycles or bicycles, no people inside vehicles recognizable through glass. No labels, boxes, collage, watermark or readable text. 1536x1024."
+  }
+]

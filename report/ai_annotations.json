@@ -1,0 +1,1435 @@
+{
+  "coordinate_space": [
+    768,
+    512
+  ],
+  "method": "Visual annotation assisted by Codex; visible extent; coordinates scaled to original image on export.",
+  "images": {
+    "g1_01": [
+      {
+        "label": "bus",
+        "bounds": [
+          436,
+          132,
+          680,
+          350
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          62,
+          222,
+          219,
+          330
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          649,
+          216,
+          695,
+          351
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g1_02": [
+      {
+        "label": "bus",
+        "bounds": [
+          103,
+          93,
+          355,
+          330
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          527,
+          210,
+          695,
+          315
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          75,
+          216,
+          113,
+          320
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g1_03": [
+      {
+        "label": "bus",
+        "bounds": [
+          584,
+          0,
+          768,
+          422
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          100,
+          196,
+          265,
+          296
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          536,
+          203,
+          594,
+          346
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g1_04": [
+      {
+        "label": "bus",
+        "bounds": [
+          382,
+          77,
+          658,
+          324
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          0,
+          201,
+          188,
+          308
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          645,
+          196,
+          691,
+          316
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g2_01": [
+      {
+        "label": "bus",
+        "bounds": [
+          410,
+          175,
+          526,
+          289
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          537,
+          218,
+          768,
+          403
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          218,
+          216,
+          312,
+          377
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g2_02": [
+      {
+        "label": "bus",
+        "bounds": [
+          590,
+          0,
+          768,
+          447
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          0,
+          214,
+          233,
+          482
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          341,
+          244,
+          406,
+          354
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g2_03": [
+      {
+        "label": "bus",
+        "bounds": [
+          24,
+          123,
+          244,
+          314
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          584,
+          213,
+          768,
+          386
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          284,
+          212,
+          367,
+          343
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g2_04": [
+      {
+        "label": "bus",
+        "bounds": [
+          622,
+          0,
+          768,
+          488
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          0,
+          216,
+          206,
+          416
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          370,
+          198,
+          424,
+          314
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          405,
+          210,
+          463,
+          319
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g3_01": [
+      {
+        "label": "car",
+        "bounds": [
+          115,
+          148,
+          304,
+          334
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          467,
+          196,
+          656,
+          355
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          316,
+          178,
+          371,
+          344
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          383,
+          194,
+          434,
+          340
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g3_02": [
+      {
+        "label": "car",
+        "bounds": [
+          33,
+          214,
+          235,
+          406
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          510,
+          157,
+          723,
+          341
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          214,
+          198,
+          303,
+          436
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          331,
+          200,
+          374,
+          320
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          485,
+          194,
+          544,
+          355
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g3_03": [
+      {
+        "label": "car",
+        "bounds": [
+          463,
+          201,
+          730,
+          400
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          416,
+          217,
+          489,
+          316
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          98,
+          190,
+          194,
+          428
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          213,
+          196,
+          265,
+          333
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          289,
+          210,
+          319,
+          293
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g3_04": [
+      {
+        "label": "car",
+        "bounds": [
+          510,
+          85,
+          768,
+          395
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          160,
+          195,
+          337,
+          331
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          348,
+          181,
+          403,
+          315
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          415,
+          161,
+          476,
+          319
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g4_01": [
+      {
+        "label": "bus",
+        "bounds": [
+          251,
+          218,
+          376,
+          340
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          400,
+          274,
+          496,
+          349
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          610,
+          263,
+          657,
+          374
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g4_02": [
+      {
+        "label": "bus",
+        "bounds": [
+          497,
+          110,
+          706,
+          301
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          65,
+          210,
+          267,
+          342
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          348,
+          201,
+          420,
+          336
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g4_03": [
+      {
+        "label": "bus",
+        "bounds": [
+          364,
+          259,
+          438,
+          346
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          587,
+          291,
+          753,
+          385
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          62,
+          274,
+          98,
+          399
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          95,
+          287,
+          128,
+          394
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g4_04": [
+      {
+        "label": "bus",
+        "bounds": [
+          113,
+          109,
+          282,
+          251
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          504,
+          172,
+          731,
+          303
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          294,
+          160,
+          369,
+          291
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g5_01": [
+      {
+        "label": "bus",
+        "bounds": [
+          330,
+          209,
+          408,
+          267
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "bus",
+        "bounds": [
+          410,
+          167,
+          581,
+          317
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          0,
+          226,
+          208,
+          475
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          204,
+          260,
+          326,
+          354
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          293,
+          245,
+          371,
+          306
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          343,
+          252,
+          559,
+          425
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          163,
+          239,
+          189,
+          288
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          193,
+          243,
+          218,
+          309
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          653,
+          226,
+          691,
+          330
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          694,
+          232,
+          735,
+          347
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g5_02": [
+      {
+        "label": "bus",
+        "bounds": [
+          575,
+          94,
+          768,
+          354
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          255,
+          224,
+          404,
+          355
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          387,
+          239,
+          454,
+          309
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          393,
+          222,
+          470,
+          287
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          468,
+          230,
+          545,
+          294
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          541,
+          234,
+          578,
+          286
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          13,
+          185,
+          71,
+          388
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          78,
+          206,
+          118,
+          378
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          107,
+          216,
+          153,
+          368
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          206,
+          234,
+          226,
+          270
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          226,
+          235,
+          238,
+          268
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g5_03": [
+      {
+        "label": "bus",
+        "bounds": [
+          74,
+          159,
+          251,
+          254
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "bus",
+        "bounds": [
+          274,
+          206,
+          343,
+          270
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          268,
+          242,
+          546,
+          459
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          0,
+          196,
+          197,
+          471
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "true"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          157,
+          244,
+          267,
+          349
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          280,
+          232,
+          369,
+          295
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          245,
+          241,
+          271,
+          264
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          243,
+          236,
+          254,
+          248
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          622,
+          229,
+          649,
+          301
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          663,
+          227,
+          690,
+          307
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          709,
+          217,
+          750,
+          323
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ],
+    "g5_04": [
+      {
+        "label": "bus",
+        "bounds": [
+          27,
+          187,
+          242,
+          317
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          225,
+          252,
+          305,
+          319
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          335,
+          241,
+          422,
+          318
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          454,
+          253,
+          542,
+          325
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          546,
+          250,
+          659,
+          324
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "car",
+        "bounds": [
+          505,
+          252,
+          549,
+          280
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          118,
+          245,
+          213,
+          397
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          267,
+          235,
+          369,
+          401
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          404,
+          244,
+          459,
+          391
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          575,
+          248,
+          664,
+          411
+        ],
+        "occluded": "0",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      },
+      {
+        "label": "person",
+        "bounds": [
+          714,
+          250,
+          729,
+          278
+        ],
+        "occluded": "1",
+        "attributes": {
+          "source": "fixed",
+          "truncated": "false"
+        }
+      }
+    ]
+  }
+}
